@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人编码规范"
+  short_description: "在所有会话中持续遵循小主指定的中文沟通、简洁编码、精准修改和验证规范"
+  default_prompt: "Use $personal-coding-guidelines to complete this request using my standing communication and coding preferences."
